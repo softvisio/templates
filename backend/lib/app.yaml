@@ -17,7 +17,7 @@ templates: ~
 
 components:
   env:
-    name: ~
+    appName: ~
 
   locales:
     locales: [en-GB, en-US, uk-UA, ru-RU]
