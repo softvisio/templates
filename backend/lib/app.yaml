@@ -1,8 +1,8 @@
 dependencies:
   - "@corejslib/app"
 
-services:
-  main:
+environments:
+  default:
     components:
       api: true
       rpc: true
@@ -11,7 +11,7 @@ services:
       threads: true
       webpack: true
 
-defaultService: main
+defaultEnvironmentName: default
 
 templates: ~
 
