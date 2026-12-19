@@ -1,7 +1,7 @@
 dependencies:
   - "@corejslib/app"
 
-environments:
+configurations:
   default:
     requiredComponents:
       api: true
@@ -13,7 +13,7 @@ environments:
 
     components: ~
 
-defaultEnvironmentName: default
+defaultConfigurationName: default
 
 templates: ~
 
