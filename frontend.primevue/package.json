@@ -35,6 +35,6 @@
         "start": "zwebpack dev --mode=development"
     },
     "devDependencies": {
-        "@corejslib/vue": "^7.0.0"
+        "@corejslib/vue-primevue": "^1.0.0"
     }
 }
